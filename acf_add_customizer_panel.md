@@ -36,7 +36,7 @@ Call this function before or inside the init hook.
 `$panel_id` String  
 The Panel ID.
 
-## Examples
+## Example
 
 ```
 $panel_id = acf_add_customizer_panel(array(
