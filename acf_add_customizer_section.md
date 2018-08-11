@@ -22,23 +22,27 @@ Call this function before or inside the init hook.
 
     - `active_callback` (optional) callable  
       If storage type is `post` or `term` the default is a function which returns whether the current page is a post or a term archive page.  
-      see also (https://developer.wordpress.org/reference/classes/wp_customize_manager/add_section/)
+      see also https://developer.wordpress.org/reference/classes/wp_customize_manager/add_section/
 
     - `panel` (optional) null|String.  
       Parent panel ID. Default `null` 
-      see (https://developer.wordpress.org/reference/classes/wp_customize_manager/add_section/)
+      see https://developer.wordpress.org/reference/classes/wp_customize_manager/add_section/
 
     - `capability` (optional) String. 
       Default: `'edit_theme_options'`  
-      see (https://developer.wordpress.org/reference/classes/wp_customize_manager/add_section/)
+      see https://developer.wordpress.org/reference/classes/wp_customize_manager/add_section/
 
     - `theme_supports` (optional) array  
       Default: `array()`  
-      see (https://developer.wordpress.org/reference/classes/wp_customize_manager/add_section/)
+      see https://developer.wordpress.org/reference/classes/wp_customize_manager/add_section/
 
-    - `description` (optional) array  
+    - `description` (optional) String  
       Default: `''`  
-      see (https://developer.wordpress.org/reference/classes/wp_customize_manager/add_section/)
+      see https://developer.wordpress.org/reference/classes/wp_customize_manager/add_section/
+
+    - `priority` (optional) integer  
+      Default: `160`  
+      see https://developer.wordpress.org/reference/classes/wp_customize_manager/add_section/
 
     - `description_hidden` (optional) Boolean  
       Default: `false`  
