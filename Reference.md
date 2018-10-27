@@ -11,4 +11,5 @@
 [`acf_get_preview_value`](acf_get_preview_value) (Internal use)
 
 ## Examples
-(coming [soonish](https://smbc-comics.com/soonish/))
+ - [Edit Shortcuts](./Example:-Edit-Shortcuts)
+ - (more coming [soonish](https://smbc-comics.com/soonish/))
