@@ -54,7 +54,7 @@ $section_id String If you did not specify a post_id, this will be the second arg
 ## Examples
 
 ### Post meta
-```
+```php
 acf_add_customizer_section(array(
     'title'        => 'Some Post Meta',
     'storage_type' => 'post',
@@ -62,7 +62,7 @@ acf_add_customizer_section(array(
 ```
 
 ### Theme mod
-```
+```php
 // in the init hook
 acf_add_customizer_section(array(
     'title'        => 'Mod the Theme',
