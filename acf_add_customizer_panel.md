@@ -38,7 +38,7 @@ The Panel ID.
 
 ## Example
 
-```
+```php
 $panel_id = acf_add_customizer_panel(array(
     'title'        => 'Theme-Options',
 ));
